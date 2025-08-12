@@ -1,0 +1,52 @@
+/* login.css */
+
+.center {
+  display: flex;
+  justify-content: end;
+  align-items: end;
+  height: 100vh;
+  /* background-color: rgb(111, 195, 231); */
+  /* background-color: #e8f1f4; */
+  background-size: cover;
+  background-color: #dadada;
+  background-image: url(C:\jobl\src\assets\images\theeee.avif);
+  
+}
+
+form {
+  
+  
+  background-color: rgba(255, 255, 255, 0.438);
+  padding: 80px;
+  border-radius: 2px;
+  box-shadow: 0 2px 4px rgb(0, 0, 0);
+  width: 300px;
+  
+  
+
+}
+
+.name,
+.Password,
+label {
+  display: flexbox;
+  margin-bottom: 10px;
+
+  
+}
+
+
+input[type="name"],
+input[type="password"] {
+  width: 500%;
+  padding: 10px;
+  margin-bottom: 10%;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+}
+.p
+{
+  padding: 5%;
+}
+
+/* Add more styles as needed */
